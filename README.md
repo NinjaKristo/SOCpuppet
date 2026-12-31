@@ -1,5 +1,5 @@
 
-<h1 align="center">Self-Operating Computer Framework</h1>
+<h1 align="center">SOCpuppet Self-Operating Computer Framework</h1>
 
 <p align="center">
   <strong>A framework to enable multimodal models to operate a computer.</strong>
